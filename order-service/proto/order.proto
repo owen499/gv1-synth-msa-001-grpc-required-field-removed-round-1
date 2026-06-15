@@ -3,7 +3,6 @@ package toymsa.order;
 
 message OrderRequest {
   string customer_id = 1;
-  string item_id = 2;
   int32 quantity = 3;
 }
 
