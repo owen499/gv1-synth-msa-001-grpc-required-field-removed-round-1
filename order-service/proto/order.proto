@@ -1,0 +1,17 @@
+syntax = "proto3";
+package toymsa.order;
+
+message OrderRequest {
+  string customer_id = 1;
+  string item_id = 2;
+  int32 quantity = 3;
+}
+
+message OrderReply {
+  string order_id = 1;
+  string status = 2;
+}
+
+service OrderService {
+  rpc CreateOrder(OrderRequest) returns (OrderReply);
+}
